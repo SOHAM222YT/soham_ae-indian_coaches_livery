@@ -9,7 +9,7 @@
 
 <a href="https://raw.githubusercontent.com/SOHAM222YT/soham_ae-indian_coaches_livery/main/sohamae_indian_coaches_livery.scs"><img src="https://img.shields.io/badge/download-.scs%20mod-2ea44f?style=for-the-badge" alt="Download the mod"></a>
 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3842438269"><img src="https://img.shields.io/badge/subscribe%20on-steam%20workshop-1b2838?style=for-the-badge&logo=steam&logoColor=white" alt="Steam Workshop"></a>
-<a href="https://discord.com/invite/fSrxHrPA2n"><img src="https://img.shields.io/badge/join%20us%20on-discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join us on Discord"></a>
+<a href="https://discord.gg/WWtyPbRDRX"><img src="https://img.shields.io/badge/join%20us%20on-discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join us on Discord"></a>
 <a href="https://ko-fi.com/techwalatalks"><img src="https://img.shields.io/badge/support%20on-ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Support on Ko-fi"></a><br>
 <img src="https://img.shields.io/badge/mod-v3.11-555?style=for-the-badge" alt="Mod v3.11">
 <img src="https://img.shields.io/badge/ETS2-1.62-555?style=for-the-badge" alt="ETS2 1.62">
@@ -98,7 +98,7 @@ Can't find your favourite operator? Request it at **[sohamae.in/mods/ets2/coache
 
 Questions, bugs and ideas: come and talk on our Discord.
 
-<a href="https://discord.com/invite/fSrxHrPA2n"><img src="https://img.shields.io/badge/join%20us%20on-discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join us on Discord"></a>
+<a href="https://discord.gg/WWtyPbRDRX"><img src="https://img.shields.io/badge/join%20us%20on-discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join us on Discord"></a>
 
 When something looks wrong, a screenshot of the bus (and `Documents\Euro Truck Simulator 2\game.log.txt` if the game complains) helps a lot.
 
