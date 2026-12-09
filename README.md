@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/logo.png" width="120" alt="SOHAM_AE MODS">
+
 # SOHAM_AE Indian Coaches Livery
 
 **Indian bus operator paint jobs for the Euro Truck Simulator 2 Coaches DLC.**<br>
